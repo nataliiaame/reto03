@@ -16,3 +16,6 @@ Crea una presentación (PowerPoint/Google Slides/LibreOffice Impress).
 - modelo exacto
 - precio
 - URL (como texto o QR si quieres)
+
+- 
+https://www.canva.com/design/DAHCJnUvREw/QWJZ18eb27c4kAfLynwFxA/edit?utm_content=DAHCJnUvREw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
